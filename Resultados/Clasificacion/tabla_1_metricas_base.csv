@@ -1,0 +1,5 @@
+Modelo,División,Accuracy_%,Precision_%,Recall_%,F1_Score_%
+Árbol de Decisión,80/20,67.86,73.6,65.25,69.17
+Random Forest,80/20,68.96,73.17,69.2,71.13
+Árbol de Decisión,50/50,67.16,72.39,65.58,68.81
+Random Forest,50/50,68.64,72.52,69.62,71.04
