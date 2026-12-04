@@ -1,0 +1,5 @@
+Modelo,División,Verdaderos_Negativos,Falsos_Positivos,Falsos_Negativos,Verdaderos_Positivos,Total_Prueba
+Árbol de Decisión,80/20,3879,1562,2364,4356,12161
+Random Forest,80/20,3743,1698,2080,4640,12161
+Árbol de Decisión,50/50,9805,3797,6262,10537,30401
+Random Forest,50/50,9195,4407,5142,11657,30401

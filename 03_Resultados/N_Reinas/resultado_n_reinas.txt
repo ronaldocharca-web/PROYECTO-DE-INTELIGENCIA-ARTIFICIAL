@@ -1,0 +1,4 @@
+Tablero: 8 x 8
+Semilla: 42
+Solución: [6, 2, 7, 1, 4, 0, 5, 3]
+Conflictos: 0

@@ -1,0 +1,5 @@
+Modelo,División,Mediana_Accuracy_%,DE_Accuracy_%,Estabilidad_Accuracy,Mediana_F1_%,DE_F1_%,Estabilidad_F1
+Árbol de Decisión,80/20,67.52,0.379,Alta,69.18,0.493,Alta
+Random Forest,80/20,68.75,0.339,Alta,71.15,0.35,Alta
+Árbol de Decisión,50/50,67.09,0.28,Alta,68.89,0.481,Alta
+Random Forest,50/50,68.57,0.183,Alta,71.04,0.281,Alta

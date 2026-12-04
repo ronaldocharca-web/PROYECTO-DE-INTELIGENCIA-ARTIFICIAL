@@ -1,0 +1,3 @@
+Tablero: 5 x 5
+Combinaciones: 53130
+Colocaciones sin ataques: 9386

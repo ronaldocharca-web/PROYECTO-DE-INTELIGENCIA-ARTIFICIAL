@@ -1,0 +1,5 @@
+Modelo,División,Mejor_Configuracion_Accuracy,Mejor_Accuracy_%,Mejor_Configuracion_F1,Mejor_F1_%,Mejor_PCA_Accuracy,Accuracy_Mejor_PCA_%,Diferencia_Mejor_PCA_Accuracy_pp,Mejor_PCA_F1,F1_Mejor_PCA_%
+Árbol de Decisión,80/20,Sin PCA (27 vars),67.72,Sin PCA (27 vars),68.93,PCA k=12,66.94,-0.78,PCA k=9,68.87
+Random Forest,80/20,Sin PCA (27 vars),68.93,PCA k=3,71.09,PCA k=12,68.7,-0.23,PCA k=3,71.09
+Árbol de Decisión,50/50,Sin PCA (27 vars),66.91,PCA k=5,68.13,PCA k=10,66.32,-0.59,PCA k=5,68.13
+Random Forest,50/50,Sin PCA (27 vars),68.59,Sin PCA (27 vars),70.94,PCA k=10,68.27,-0.32,PCA k=10,70.6

@@ -1,0 +1,5 @@
+Modelo,División,Mediana_Accuracy_%,Media_Accuracy_%,DE_Accuracy_%,IQR_Accuracy_%,Min_Accuracy_%,Max_Accuracy_%,Mediana_F1_%,Media_F1_%,DE_F1_%,IQR_F1_%,Min_F1_%,Max_F1_%,Mediana_Precision_%,Mediana_Recall_%
+Árbol de Decisión,80/20,67.52,67.53,0.379,0.473,66.71,68.68,69.18,69.21,0.493,0.713,68.24,70.56,72.63,66.11
+Random Forest,80/20,68.75,68.73,0.339,0.5,68.03,69.78,71.15,71.13,0.35,0.457,70.16,72.15,72.61,69.75
+Árbol de Decisión,50/50,67.09,67.1,0.28,0.405,66.36,67.7,68.89,68.88,0.481,0.653,67.69,70.26,72.2,65.94
+Random Forest,50/50,68.57,68.59,0.183,0.329,68.25,68.97,71.04,71.06,0.281,0.462,70.4,71.73,72.35,69.81
